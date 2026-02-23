@@ -1,0 +1,36 @@
+/* Добавьте в самый конец style.css */
+
+@media (max-width: 575.98px) {
+    /* На очень маленьких телефонах — одна карточка в ряд */
+    .col-md-6.col-lg-3 {
+        width: 100%; /* Занимает всю ширину */
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+    /* На небольших планшетах — две карточки в ряд */
+    .col-md-6.col-lg-3 {
+        width: 50%;
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+/* Уменьшаем шрифты в карточках для мобильных */
+@media (max-width: 767.98px) {
+    .card-title {
+        font-size: 1.2rem; /* Уменьшаем с 1.4rem */
+    }
+    .card-text {
+        font-size: 0.95rem; /* Уменьшаем с 1.125rem */
+    }
+    .btn-outline-purple {
+        font-size: 1rem;
+        padding: 8px 12px;
+    }
+    .card-img-top {
+        height: 200px; /* Уменьшаем высоту картинок */
+    }
+}

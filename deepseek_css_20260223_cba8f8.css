@@ -1,0 +1,23 @@
+/* Добавьте в самый конец style.css */
+
+@media (max-width: 767.98px) {
+    .hero-section {
+        min-height: 70vh; /* Можно чуть уменьшить высоту */
+        text-align: center; /* Центрируем текст на мобильных */
+        background: linear-gradient(135deg, rgba(44, 26, 51, 0.8), rgba(22, 12, 28, 0.95)), url('hero-bg.jpg') center/cover; /* Делаем оверлей темнее для читаемости */
+    }
+
+    .hero-section .lead {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .btn-hero {
+        font-size: 1.2rem; /* Уменьшаем кнопку */
+        padding: 12px 30px; /* Уменьшаем паддинги */
+        width: 100%; /* Кнопка на всю ширину для удобного тапа */
+        max-width: 300px; /* Но не больше 300px */
+        margin-left: auto;
+        margin-right: auto;
+    }
+}

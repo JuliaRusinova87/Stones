@@ -1,0 +1,19 @@
+/* Добавьте в самый конец style.css */
+
+@media (max-width: 575.98px) {
+    .benefits-grid .benefit-card {
+        padding: 20px 15px !important; /* Уменьшаем внутренние отступы */
+    }
+
+    .benefit-card h4 {
+        font-size: 1.3rem; /* Уменьшаем заголовки */
+    }
+
+    .benefit-card p {
+        font-size: 0.95rem;
+    }
+    
+    .benefit-card i {
+        font-size: 2.5rem; /* Уменьшаем иконки */
+    }
+}

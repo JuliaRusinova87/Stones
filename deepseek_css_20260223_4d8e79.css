@@ -1,0 +1,21 @@
+/* Добавьте в самый конец style.css */
+
+/* Базовые отступы для всего контента на мобильных */
+@media (max-width: 767.98px) {
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    /* Убираем лишние отступы у секций, так как они теперь есть у контейнера */
+    .section-padding {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    /* Для hero-секции текст не должен упираться в края */
+    .hero-section .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}

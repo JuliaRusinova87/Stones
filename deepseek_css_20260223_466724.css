@@ -1,0 +1,22 @@
+/* Добавьте в самый конец style.css */
+
+@media (max-width: 767.98px) {
+    #contact .col-lg-8 {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .form-control, .form-select {
+        font-size: 1rem; /* Стандартный размер, чтобы при фокусе браузер не зумил страницу */
+        min-height: 50px; /* Немного уменьшаем, но оставляем в пределах 44+ */
+        padding: 12px 16px;
+    }
+
+    textarea.form-control {
+        min-height: 100px;
+    }
+
+    .btn-cta {
+        font-size: 1.1rem;
+    }
+}

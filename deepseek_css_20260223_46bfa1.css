@@ -1,0 +1,26 @@
+/* Добавьте в самый конец style.css */
+
+@media (max-width: 767.98px) {
+    .navbar-brand {
+        font-size: 1.4rem; /* Уменьшаем логотип */
+    }
+
+    .navbar .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    /* Увеличиваем область клика по ссылкам в выпадающем меню */
+    .nav-link {
+        padding: 15px 20px !important;
+        text-align: center; /* Центрируем ссылки в бургер-меню */
+    }
+
+    /* Кнопка CTA в меню на всю ширину */
+    .navbar-collapse .btn-cta {
+        display: block;
+        width: calc(100% - 30px);
+        margin: 10px auto 20px auto;
+        text-align: center;
+    }
+}
